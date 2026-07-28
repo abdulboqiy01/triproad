@@ -5179,6 +5179,544 @@ export const CITY_DATABASE = {
       "car": 0
     }
   }
+,
+
+  "london": {
+    "name": "Лондон",
+    "country": "Великобритания",
+    "info": "Столица Великобритании, город с богатой историей и множеством достопримечательностей.",
+    "hotels": [
+      {
+        "name": "The Ritz London",
+        "category": "luxury",
+        "price": 500,
+        "rating": 4.8,
+        "address": "150 Piccadilly, London",
+        "description": "Иконический 5-звездочный отель",
+        "lat": 51.5071,
+        "lng": -0.1417
+      },
+      {
+        "name": "Premier Inn London",
+        "category": "mid-range",
+        "price": 120,
+        "rating": 4.2,
+        "address": "County Hall, London",
+        "description": "Комфортный отель с отличным расположением",
+        "lat": 51.5019,
+        "lng": -0.1187
+      },
+      {
+        "name": "Wombat's City Hostel",
+        "category": "economy",
+        "price": 40,
+        "rating": 4.4,
+        "address": "7 Dock St, London",
+        "description": "Популярный хостел для путешественников",
+        "lat": 51.5098,
+        "lng": -0.0674
+      }
+    ],
+    "restaurants": [
+      {
+        "name": "Gordon Ramsay",
+        "cuisine": "Европейская",
+        "priceRange": "$$$",
+        "avgMealCost": 150,
+        "rating": 4.9,
+        "address": "68 Royal Hospital Rd, London",
+        "description": "Ресторан с 3 звездами Мишлен",
+        "lat": 51.4854,
+        "lng": -0.1620
+      },
+      {
+        "name": "Dishoom",
+        "cuisine": "Национальная",
+        "priceRange": "$$",
+        "avgMealCost": 30,
+        "rating": 4.6,
+        "address": "12 Upper St Martin's Ln, London",
+        "description": "Популярный индийский ресторан",
+        "lat": 51.5126,
+        "lng": -0.1265
+      }
+    ],
+    "attractions": [
+      {
+        "name": "Лондонский Тауэр",
+        "description": "Исторический замок на северном берегу Темзы",
+        "cost": 30,
+        "lat": 51.5081,
+        "lng": -0.0759
+      },
+      {
+        "name": "Британский музей",
+        "description": "Один из крупнейших и важнейших музеев истории и культуры",
+        "cost": 0,
+        "lat": 51.5194,
+        "lng": -0.1270
+      },
+      {
+        "name": "Букингемский дворец",
+        "description": "Официальная лондонская резиденция британских монархов",
+        "cost": 25,
+        "lat": 51.5014,
+        "lng": -0.1419
+      }
+    ],
+    "transportCost": {
+      "plane": 300,
+      "train": 150,
+      "car": 100
+    }
+  },
+  "rome": {
+    "name": "Рим",
+    "country": "Италия",
+    "info": "Столица Италии, вечный город, наполненный древней историей и искусством.",
+    "hotels": [
+      {
+        "name": "Hotel Eden",
+        "category": "luxury",
+        "price": 600,
+        "rating": 4.9,
+        "address": "Via Ludovisi 49, Rome",
+        "description": "Роскошный отель с панорамным видом",
+        "lat": 41.9064,
+        "lng": 12.4872
+      },
+      {
+        "name": "Hotel Quirinale",
+        "category": "mid-range",
+        "price": 150,
+        "rating": 4.3,
+        "address": "Via Nazionale 7, Rome",
+        "description": "Исторический отель в центре",
+        "lat": 41.9023,
+        "lng": 12.4952
+      },
+      {
+        "name": "YellowSquare Rome",
+        "category": "economy",
+        "price": 35,
+        "rating": 4.5,
+        "address": "Via Palestro 51, Rome",
+        "description": "Яркий и живой хостел",
+        "lat": 41.9056,
+        "lng": 12.5050
+      }
+    ],
+    "restaurants": [
+      {
+        "name": "La Pergola",
+        "cuisine": "Европейская",
+        "priceRange": "$$$",
+        "avgMealCost": 200,
+        "rating": 4.8,
+        "address": "Via Alberto Cadlolo 101, Rome",
+        "description": "Единственный ресторан Рима с 3 звездами Мишлен",
+        "lat": 41.9213,
+        "lng": 12.4431
+      },
+      {
+        "name": "Armando al Pantheon",
+        "cuisine": "Национальная",
+        "priceRange": "$$",
+        "avgMealCost": 40,
+        "rating": 4.6,
+        "address": "Salita de' Crescenzi 31, Rome",
+        "description": "Традиционная римская кухня",
+        "lat": 41.8988,
+        "lng": 12.4764
+      }
+    ],
+    "attractions": [
+      {
+        "name": "Колизей",
+        "description": "Амфитеатр Флавиев - памятник архитектуры Древнего Рима",
+        "cost": 16,
+        "lat": 41.8902,
+        "lng": 12.4922
+      },
+      {
+        "name": "Пантеон",
+        "description": "Храм всех богов в Риме, памятник центрическо-купольной архитектуры",
+        "cost": 0,
+        "lat": 41.8986,
+        "lng": 12.4769
+      },
+      {
+        "name": "Фонтан Треви",
+        "description": "Самый крупный фонтан Рима",
+        "cost": 0,
+        "lat": 41.9009,
+        "lng": 12.4833
+      }
+    ],
+    "transportCost": {
+      "plane": 250,
+      "train": 100,
+      "car": 120
+    }
+  }
+,
+
+  "navoi": {
+    "name": "Навои",
+    "country": "Узбекистан",
+    "info": "Молодой индустриальный город в Узбекистане с красивыми парками и озером.",
+    "hotels": [
+      {
+        "name": "Silk Road Hotel",
+        "category": "mid-range",
+        "price": 60,
+        "rating": 4.4,
+        "address": "Navoi Street, Navoi",
+        "description": "Комфортный отель в центре города",
+        "lat": 40.0844,
+        "lng": 65.3792
+      },
+      {
+        "name": "Grand Hotel Navoi",
+        "category": "luxury",
+        "price": 100,
+        "rating": 4.6,
+        "address": "Islam Karimov Street, Navoi",
+        "description": "Современный и комфортабельный отель",
+        "lat": 40.0880,
+        "lng": 65.3740
+      },
+      {
+        "name": "Humo Hostel",
+        "category": "economy",
+        "price": 25,
+        "rating": 4.1,
+        "address": "Ghalaba Street, Navoi",
+        "description": "Простой хостел для транзитных туристов",
+        "lat": 40.0900,
+        "lng": 65.3800
+      }
+    ],
+    "restaurants": [
+      {
+        "name": "Navoi Restaurant",
+        "cuisine": "Национальная",
+        "priceRange": "$$",
+        "avgMealCost": 15,
+        "rating": 4.5,
+        "address": "Central Park, Navoi",
+        "description": "Традиционная узбекская кухня",
+        "lat": 40.0810,
+        "lng": 65.3820
+      },
+      {
+        "name": "Evraziya",
+        "cuisine": "Европейская",
+        "priceRange": "$$",
+        "avgMealCost": 20,
+        "rating": 4.2,
+        "address": "Navoi Avenue, Navoi",
+        "description": "Европейские блюда и приятная атмосфера",
+        "lat": 40.0855,
+        "lng": 65.3755
+      }
+    ],
+    "attractions": [
+      {
+        "name": "Парк имени Алишера Навои",
+        "description": "Огромный парк отдыха с озером и зелеными аллеями",
+        "cost": 0,
+        "lat": 40.0780,
+        "lng": 65.3850
+      },
+      {
+        "name": "Храм Сергия Радонежского",
+        "description": "Православный храм в центре города",
+        "cost": 0,
+        "lat": 40.0950,
+        "lng": 65.3780
+      },
+      {
+        "name": "Караван-сарай Рабат-и Малик (окрестности)",
+        "description": "Исторический памятник архитектуры XI века",
+        "cost": 5,
+        "lat": 40.1200,
+        "lng": 65.1500
+      }
+    ],
+    "transportCost": {
+      "plane": 80,
+      "train": 30,
+      "car": 40
+    }
+  },
+  "khiva": {
+    "name": "Хива",
+    "country": "Узбекистан",
+    "info": "Город-музей под открытым небом, жемчужина Хорезмского оазиса.",
+    "hotels": [
+      {
+        "name": "Orient Star Khiva",
+        "category": "luxury",
+        "price": 80,
+        "rating": 4.7,
+        "address": "Ichan Kala, Khiva",
+        "description": "Отель расположен в здании медресе",
+        "lat": 41.3786,
+        "lng": 60.3582
+      },
+      {
+        "name": "Malika Khiva",
+        "category": "mid-range",
+        "price": 50,
+        "rating": 4.5,
+        "address": "Pahlavon Mahmud, Khiva",
+        "description": "Уютный отель с традиционным декором",
+        "lat": 41.3760,
+        "lng": 60.3600
+      },
+      {
+        "name": "Khiva Alibek Hostel",
+        "category": "economy",
+        "price": 15,
+        "rating": 4.8,
+        "address": "Amir Temur, Khiva",
+        "description": "Гостеприимный хостел рядом с Ичан-Калой",
+        "lat": 41.3800,
+        "lng": 60.3650
+      }
+    ],
+    "restaurants": [
+      {
+        "name": "Terrassa Cafe",
+        "cuisine": "Национальная",
+        "priceRange": "$$",
+        "avgMealCost": 15,
+        "rating": 4.8,
+        "address": "Ichan Kala, Khiva",
+        "description": "Прекрасный вид на старый город и вкусная еда",
+        "lat": 41.3770,
+        "lng": 60.3580
+      },
+      {
+        "name": "Khorezm Art Restaurant",
+        "cuisine": "Национальная",
+        "priceRange": "$$",
+        "avgMealCost": 12,
+        "rating": 4.5,
+        "address": "Ichan Kala, Khiva",
+        "description": "Традиционные хорезмские блюда (шивит оши, тухум барак)",
+        "lat": 41.3790,
+        "lng": 60.3610
+      }
+    ],
+    "attractions": [
+      {
+        "name": "Ичан-Кала",
+        "description": "Внутренний город Хивы, окруженный крепостной стеной",
+        "cost": 15,
+        "lat": 41.3775,
+        "lng": 60.3585
+      },
+      {
+        "name": "Минарет Кальта-Минар",
+        "description": "Недостроенный минарет, покрытый уникальной глазурью",
+        "cost": 0,
+        "lat": 41.3782,
+        "lng": 60.3588
+      },
+      {
+        "name": "Джума-мечеть",
+        "description": "Уникальная мечеть с 212 деревянными резными колоннами",
+        "cost": 5,
+        "lat": 41.3771,
+        "lng": 60.3602
+      }
+    ],
+    "transportCost": {
+      "plane": 100,
+      "train": 40,
+      "car": 50
+    }
+  },
+  "nukus": {
+    "name": "Нукус",
+    "country": "Узбекистан",
+    "info": "Столица Каракалпакстана, город знаменитый музеем искусств Савицкого.",
+    "hotels": [
+      {
+        "name": "Jipek Joli Hotel",
+        "category": "mid-range",
+        "price": 55,
+        "rating": 4.6,
+        "address": "Tatibayev Street, Nukus",
+        "description": "Традиционный стиль и гостеприимство",
+        "lat": 42.4632,
+        "lng": 59.6179
+      },
+      {
+        "name": "Tashkent Hotel Nukus",
+        "category": "economy",
+        "price": 30,
+        "rating": 4.0,
+        "address": "Nukus center",
+        "description": "Бюджетный вариант в центре",
+        "lat": 42.4600,
+        "lng": 59.6100
+      },
+      {
+        "name": "Panarams Hotel",
+        "category": "luxury",
+        "price": 90,
+        "rating": 4.5,
+        "address": "Turtkulskiy Prospekt, Nukus",
+        "description": "Современный и стильный отель",
+        "lat": 42.4650,
+        "lng": 59.6200
+      }
+    ],
+    "restaurants": [
+      {
+        "name": "Nukus Restaurant",
+        "cuisine": "Национальная",
+        "priceRange": "$$",
+        "avgMealCost": 15,
+        "rating": 4.3,
+        "address": "Central Square, Nukus",
+        "description": "Каракалпакские и узбекские блюда",
+        "lat": 42.4620,
+        "lng": 59.6150
+      },
+      {
+        "name": "Cinnamon Cafe",
+        "cuisine": "Европейская",
+        "priceRange": "$",
+        "avgMealCost": 10,
+        "rating": 4.5,
+        "address": "Nukus Street, Nukus",
+        "description": "Уютное кафе с кофе и десертами",
+        "lat": 42.4640,
+        "lng": 59.6180
+      }
+    ],
+    "attractions": [
+      {
+        "name": "Музей искусств имени И. В. Савицкого",
+        "description": "Вторая по величине в мире коллекция русского авангарда",
+        "cost": 10,
+        "lat": 42.4665,
+        "lng": 59.6160
+      },
+      {
+        "name": "Миздахкан (окрестности)",
+        "description": "Древний некрополь и археологический комплекс",
+        "cost": 5,
+        "lat": 42.3950,
+        "lng": 59.3900
+      },
+      {
+        "name": "Аральское море (тур)",
+        "description": "Поездка к высохшему морю и кладбищу кораблей",
+        "cost": 150,
+        "lat": 43.8000,
+        "lng": 59.0000
+      }
+    ],
+    "transportCost": {
+      "plane": 120,
+      "train": 50,
+      "car": 60
+    }
+  },
+  "kokand": {
+    "name": "Коканд",
+    "country": "Узбекистан",
+    "info": "Древний город в Ферганской долине, центр ремесел и искусства.",
+    "hotels": [
+      {
+        "name": "Rohat Hotel",
+        "category": "mid-range",
+        "price": 40,
+        "rating": 4.3,
+        "address": "Mukimi Street, Kokand",
+        "description": "Комфортный отель недалеко от центра",
+        "lat": 40.5312,
+        "lng": 70.9325
+      },
+      {
+        "name": "Silk Road Boutique Hotel",
+        "category": "luxury",
+        "price": 70,
+        "rating": 4.8,
+        "address": "Turkiston Street, Kokand",
+        "description": "Бутик-отель с национальным колоритом",
+        "lat": 40.5340,
+        "lng": 70.9350
+      },
+      {
+        "name": "Kokand Hostel",
+        "category": "economy",
+        "price": 15,
+        "rating": 4.2,
+        "address": "Navoi Street, Kokand",
+        "description": "Недорогой хостел для молодежи",
+        "lat": 40.5300,
+        "lng": 70.9300
+      }
+    ],
+    "restaurants": [
+      {
+        "name": "Qo'qon Choyxonasi",
+        "cuisine": "Национальная",
+        "priceRange": "$",
+        "avgMealCost": 10,
+        "rating": 4.7,
+        "address": "Central Kokand",
+        "description": "Традиционная чайхана с вкуснейшим пловом и шашлыком",
+        "lat": 40.5320,
+        "lng": 70.9380
+      },
+      {
+        "name": "Milliy Taomlar",
+        "cuisine": "Национальная",
+        "priceRange": "$$",
+        "avgMealCost": 12,
+        "rating": 4.5,
+        "address": "Furqat Street, Kokand",
+        "description": "Ферганская кухня",
+        "lat": 40.5350,
+        "lng": 70.9400
+      }
+    ],
+    "attractions": [
+      {
+        "name": "Дворец Худояр-хана",
+        "description": "Резиденция последнего правителя Кокандского ханства",
+        "cost": 5,
+        "lat": 40.5361,
+        "lng": 70.9372
+      },
+      {
+        "name": "Мечеть Джами",
+        "description": "Главная пятничная мечеть города",
+        "cost": 2,
+        "lat": 40.5345,
+        "lng": 70.9330
+      },
+      {
+        "name": "Усыпальница Дахма-и-Шахон",
+        "description": "Усыпальница кокандских правителей",
+        "cost": 2,
+        "lat": 40.5400,
+        "lng": 70.9350
+      }
+    ],
+    "transportCost": {
+      "plane": 50,
+      "train": 20,
+      "car": 25
+    }
+  }
 };
 
 // Карта категорий к ценовым диапазонам
